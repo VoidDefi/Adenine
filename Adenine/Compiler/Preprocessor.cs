@@ -162,6 +162,36 @@ namespace Adenine.Compiler
                 }
             }
 
+            //это чтобы корректно происходила замена разных имён, одно из которых имеет 
+
+            while (true)
+            {
+                bool needEnd = true;
+
+                for (int i = 0; i < replaces.Count; i++)
+                {
+                    for (int j = 0; j < i; j++)
+                    {
+                        if (i != j)
+                        {
+                            if (replaces[i].original.Text.IndexOf(replaces[j].original.Text) >= 0 && 
+                                replaces[i].original.Text != replaces[j].original.Text)
+                            {
+                                var temp = replaces[i];
+                                replaces[i] = replaces[j];
+                                replaces[j] = temp;
+                                needEnd = false;
+                            }
+                        }
+                    }
+                }
+
+                if (needEnd)
+                {
+                    break;
+                }
+            }
+
             foreach (var replace in replaces)
             {
                 for (int i = 0; i < lines.Count; i++)

@@ -32,7 +32,6 @@ namespace Adenine.Compiler
             errors = errors.Concat(assemblyErrors).ToList();
 
             if (errors.Count > 0) return null;
-
             return cell;
         }
 

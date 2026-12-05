@@ -408,8 +408,9 @@ namespace Adenine.VirtualMachineEngine
 
         private static void Throw(RuntimeError error)
         {
-            Console.WriteLine();
+            Console.WriteLine(Colors.Red);
             Console.WriteLine(error.ToString());
+            Console.WriteLine(Colors.Reset);
             //Logging.Program.EmitError(error);
 
             IsStarted = false;

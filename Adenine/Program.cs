@@ -22,6 +22,8 @@ namespace Adenine
 
         public static string[] Projects { get; private set; } = [];
 
+        public static string ExecutableProgramRootPath { get; private set; } = null;
+
         public static void Main(string[] args)
         {
             ReservedNames.SetupRegistry();
@@ -188,6 +190,8 @@ namespace Adenine
                 return;
             }
 
+            ExecutableProgramRootPath = binDirectory;
+
             Cell cell = ProgramSerializer.DeSerialize(File.ReadAllBytes($"{binDirectory}{ProgramFile}"));
 
             Console.WriteLine($"Program '{Colors.Cyan}{CurrentProject}{Colors.Reset}' was loaded");
@@ -218,6 +222,8 @@ namespace Adenine
 
             //return to start window
             Console.Write("\x1b[?1049l");
+
+            ExecutableProgramRootPath = null;
         }
 
         internal static void Decompile()
