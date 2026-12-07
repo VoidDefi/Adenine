@@ -1,0 +1,93 @@
+//libs\console\color\initConColors
+//
+//description:
+// initialize console colors 
+//
+//args:
+// -
+//
+//return:
+// -
+
+~insert lib\ways
+
+gen init
+{
+	condition
+	{
+		ANYWAY
+	}
+
+	result
+	{
+		//grays set
+
+		set white-R(255) next
+		set white-G(255) next
+		set white-B(255) next
+
+		set gray-R(128) next
+		set gray-G(128) next
+		set gray-B(128) next
+
+		set dark-gray-R(64) next
+		set dark-gray-G(64) next
+		set dark-gray-B(64) next
+
+		set black-R(0) next
+		set black-G(0) next
+		set black-B(0) next
+
+		//std colors set
+
+		set red-R(255) next
+		set red-G(0) next
+		set red-B(0) next
+
+		set green-R(0) next
+		set green-G(255) next
+		set green-B(0) next
+
+		set blue-R(0) next
+		set blue-G(0) next
+		set blue-B(255) next
+
+		set yellow-R(255) next
+		set yellow-G(255) next
+		set yellow-B(0) next
+
+		set cyan-R(0) next
+		set cyan-G(255) next
+		set cyan-B(255) next
+
+		set magenta-R(255) next
+		set magenta-G(0) next
+		set magenta-B(255) next
+
+		//dark std colors set
+
+		set dark-red-R(128) next
+		set dark-red-G(0) next
+		set dark-red-B(0) next
+
+		set dark-green-R(0) next
+		set dark-green-G(128) next
+		set dark-green-B(0) next
+
+		set dark-blue-R(0) next
+		set dark-blue-G(0) next
+		set dark-blue-B(128) next
+
+		set dark-yellow-R(128) next
+		set dark-yellow-G(128) next
+		set dark-yellow-B(0) next
+
+		set dark-cyan-R(0) next
+		set dark-cyan-G(128) next
+		set dark-cyan-B(128) next
+
+		set dark-magenta-R(128) next
+		set dark-magenta-G(0) next
+		set dark-magenta-B(128)
+	}
+}

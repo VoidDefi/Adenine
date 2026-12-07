@@ -1,0 +1,23 @@
+~insert lib\console\color\initConColors
+~insert lib\console\color\setFColor
+~insert lib\console\color\setBColor
+~insert lib\console\color\resetColor
+
+~replace WHITE        : initConColors.white-R getlink
+~replace GRAY         : initConColors.gray-R getlink
+~replace DARK-GRAY    : initConColors.dark-gray-R getlink
+~replace BLACK        : initConColors.black-R getlink
+
+~replace RED          : initConColors.red-R getlink
+~replace GREEN        : initConColors.green-R getlink
+~replace BLUE         : initConColors.blue-R getlink
+~replace YELLOW       : initConColors.yellow-R getlink
+~replace CYAN         : initConColors.cyan-R getlink
+~replace MAGENTA      : initConColors.magenta-R getlink
+
+~replace DARK-RED     : initConColors.dark-red-R getlink
+~replace DARK-GREEN   : initConColors.dark-green-R getlink
+~replace DARK-BLUE    : initConColors.dark-blue-R getlink
+~replace DARK-YELLOW  : initConColors.dark-yellow-R getlink
+~replace DARK-CYAN    : initConColors.dark-cyan-R getlink
+~replace DARK-MAGENTA : initConColors.dark-magenta-R getlink

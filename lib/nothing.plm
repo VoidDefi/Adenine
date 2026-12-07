@@ -1,0 +1,16 @@
+~insert lib\ways
+
+~replace NOTHING  : set nothing(0)
+
+gen init
+{
+	condition
+	{
+		NOWAY
+	}
+
+	result
+	{
+		set nothing(0)
+	}
+}

@@ -1,0 +1,57 @@
+//libs\console\color\setBColor
+//
+//description:
+// set background console text color
+//
+//args:
+// color-arg
+//
+//return:
+// -
+
+~insert lib\console\writeIntNum
+~insert lib\ways
+
+gen setColor
+{
+	condition
+	{
+		ANYWAY
+	}
+
+	result
+	{
+		set action write(27) next // \x1b
+		set action write(91) next // [
+		set action write(52) next // 4
+		set action write(56) next // 8
+		set action write(59) next // ;
+		set action write(50) next // 2
+		set action write(59) next // ;
+
+		set temp-color-index(color-arg) next
+
+		//set red
+		set writeIntNum.value-arg(temp-color-index valuefrom) next
+		set action inject(writeIntNum getplasmid) next
+		add temp-color-index(1) next
+
+		set action write(59) next // ;
+
+		//set green
+		set writeIntNum.value-arg(temp-color-index valuefrom) next
+		set action inject(writeIntNum getplasmid) next
+		add temp-color-index(1) next
+
+		set action write(59) next // ;
+
+		//set blue
+		set writeIntNum.value-arg(temp-color-index valuefrom) next
+		set action inject(writeIntNum getplasmid) next
+		add temp-color-index(1) next
+
+		set action write(109) next // m
+
+		set color-arg(0)
+	}
+}

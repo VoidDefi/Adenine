@@ -1,0 +1,28 @@
+//libs\console\color\resetColor
+//
+//description:
+// reset console text color
+//
+//args:
+// -
+//
+//return:
+// -
+
+~insert lib\ways
+
+gen resetColor
+{
+	condition
+	{
+		ANYWAY
+	}
+
+	result
+	{
+		set action write(27) next  // \x1b
+		set action write(91) next  // [
+		set action write(51) next  // 0
+		set action write(109)      // m
+	}
+}
